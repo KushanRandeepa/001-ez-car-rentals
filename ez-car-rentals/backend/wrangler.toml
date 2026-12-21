@@ -1,0 +1,26 @@
+name = "ez-car-rentals-api"
+main = "src/index.js"
+compatibility_date = "2025-01-15"
+
+# Bind your Cloudflare R2 bucket for vehicle photographs and branding assets
+[[r2_buckets]]
+binding = "VEHICLE_IMAGES"
+bucket_name = "ez-car-rentals-media"
+
+# Optional: KV namespace for distributed rate limiting (falls back to in-memory per isolate)
+# [[kv_namespaces]]
+# binding = "RATE_LIMIT_KV"
+# id = "YOUR_KV_NAMESPACE_ID"
+
+[vars]
+ENVIRONMENT = "production"
+SITE_URL = "https://ezcarrentals.lk"
+ALLOWED_ORIGINS = "https://ezcarrentals.lk,https://www.ezcarrentals.lk,http://localhost:8788,http://127.0.0.1:5500"
+R2_PUBLIC_BASE_URL = "https://media.ezcarrentals.lk"
+MAX_UPLOAD_SIZE_BYTES = "5242880"
+
+# REQUIRED SECRETS (do NOT commit values here — set with `wrangler secret put <NAME>`):
+# - FIREBASE_PROJECT_ID
+# - FIREBASE_CLIENT_EMAIL
+# - FIREBASE_PRIVATE_KEY      (Service account PEM private key with \n escapes or real newlines)
+# - ADMIN_EMAILS              (Optional comma-separated fallback allowlist alongside Firestore role check)

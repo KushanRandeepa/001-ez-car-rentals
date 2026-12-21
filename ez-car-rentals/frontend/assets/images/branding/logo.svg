@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 60" width="260" height="60" role="img" aria-label="EZ CAR RENTALS">
+  <rect x="2" y="8" width="44" height="44" rx="10" fill="#E51B23"/>
+  <path d="M12 34c2-6 6-10 12-10h6c6 0 10 4 12 10H12z" fill="#FFFFFF" opacity="0.95"/>
+  <rect x="10" y="32" width="28" height="8" rx="3" fill="#FFFFFF"/>
+  <circle cx="17" cy="40" r="3.8" fill="#222222" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="31" cy="40" r="3.8" fill="#222222" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="58" y="31" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800" fill="#222222" letter-spacing="0.5">EZ <tspan fill="#E51B23">CAR</tspan></text>
+  <text x="58" y="48" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#666666" letter-spacing="2.8">RENTALS</text>
+</svg>

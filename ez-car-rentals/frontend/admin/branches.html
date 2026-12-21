@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Branches | EZ CAR RENTALS Admin</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="admin-sidebar" id="admin-sidebar"></aside>
+    <main class="admin-main">
+      <div class="admin-topbar"><h1>Branch Management</h1></div>
+      <div id="branch-notice" hidden></div>
+
+      <div class="panel">
+        <div class="panel-header"><h2>Add Branch</h2></div>
+        <form id="branch-form">
+          <div class="form-grid-2">
+            <div class="form-group"><label class="form-label" for="b-name">Branch Name *</label><input id="b-name" class="form-control" required></div>
+            <div class="form-group"><label class="form-label" for="b-phone">Telephone</label><input id="b-phone" class="form-control"></div>
+            <div class="form-group"><label class="form-label" for="b-address">Full Address *</label><input id="b-address" class="form-control" required></div>
+            <div class="form-group"><label class="form-label" for="b-email">Email</label><input id="b-email" type="email" class="form-control"></div>
+            <div class="form-group"><label class="form-label" for="b-hours">Opening Hours</label><input id="b-hours" class="form-control" placeholder="Mon–Sun 8:00 AM – 7:00 PM"></div>
+            <div class="form-group"><label class="form-label" for="b-maps">Google Maps Link</label><input id="b-maps" type="url" class="form-control" placeholder="https://maps.google.com/..."></div>
+          </div>
+          <div class="form-group"><label class="form-label" for="b-embed">Google Maps Embed URL (optional iframe src)</label><input id="b-embed" type="url" class="form-control"></div>
+          <button type="submit" class="btn btn-primary">Add Branch</button>
+        </form>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header"><h2>Existing Branches</h2></div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Branch</th><th>Address</th><th>Telephone</th><th>Action</th></tr></thead>
+            <tbody id="branches-table-body"><tr><td colspan="4">Loading...</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../js/config.js"></script>
+  <script src="../js/demo-data.js"></script>
+  <script src="../js/utils.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/admin-common.js"></script>
+  <script src="../js/admin-branches.js"></script>
+</body>
+</html>

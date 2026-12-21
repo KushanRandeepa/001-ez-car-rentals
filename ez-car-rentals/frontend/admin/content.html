@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Content &amp; Testimonials | EZ CAR RENTALS Admin</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="admin-sidebar" id="admin-sidebar"></aside>
+    <main class="admin-main">
+      <div class="admin-topbar"><h1>Website Content &amp; Testimonials</h1></div>
+      <div id="content-notice" hidden></div>
+
+      <div class="panel">
+        <div class="panel-header"><h2>Homepage &amp; About Us Copy</h2></div>
+        <form id="content-form">
+          <div class="form-group"><label class="form-label" for="ct-hero-heading">Hero Main Heading</label><input id="ct-hero-heading" class="form-control"></div>
+          <div class="form-group"><label class="form-label" for="ct-hero-sub">Hero Supporting Text</label><input id="ct-hero-sub" class="form-control"></div>
+          <div class="form-group"><label class="form-label" for="ct-about-intro">About Us Introduction</label><textarea id="ct-about-intro" class="form-control"></textarea></div>
+          <div class="form-grid-2">
+            <div class="form-group"><label class="form-label" for="ct-about-mission">Mission</label><textarea id="ct-about-mission" class="form-control"></textarea></div>
+            <div class="form-group"><label class="form-label" for="ct-about-vision">Vision</label><textarea id="ct-about-vision" class="form-control"></textarea></div>
+          </div>
+          <div class="form-group"><label class="form-label" for="ct-rental-terms">Default Rental Terms &amp; Conditions</label><textarea id="ct-rental-terms" class="form-control"></textarea></div>
+          <button type="submit" class="btn btn-primary">Save Content</button>
+        </form>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header"><h2>Customer Testimonials</h2></div>
+        <form id="testimonial-form" style="margin-bottom:1.25rem;">
+          <div class="form-grid-2">
+            <div class="form-group"><label class="form-label" for="t-name">Customer Name *</label><input id="t-name" class="form-control" required></div>
+            <div class="form-group"><label class="form-label" for="t-service">Service</label><select id="t-service" class="form-control"><option value="Car Rental">Car Rental</option><option value="Car Sales">Car Sales</option></select></div>
+          </div>
+          <div class="form-group"><label class="form-label" for="t-quote">Verified Customer Quote *</label><textarea id="t-quote" class="form-control" required></textarea></div>
+          <button type="submit" class="btn btn-primary btn-sm">Add Testimonial</button>
+        </form>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Customer</th><th>Service</th><th>Quote</th><th>Action</th></tr></thead>
+            <tbody id="testimonials-list-body"><tr><td colspan="4">Loading...</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../js/config.js"></script>
+  <script src="../js/demo-data.js"></script>
+  <script src="../js/utils.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/admin-common.js"></script>
+  <script src="../js/admin-content.js"></script>
+</body>
+</html>

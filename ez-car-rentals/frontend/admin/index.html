@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin Login | EZ CAR RENTALS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="admin-login-page">
+  <div class="login-card">
+    <img src="../assets/images/branding/logo.jpg" alt="EZ CAR RENTALS" style="height:52px;width:auto;">
+    <h1>Administrator Sign In</h1>
+    <p>Authorized staff only. In local preview mode, use username <strong>admin</strong> and password <strong>1234</strong>.</p>
+
+    <form id="admin-login-form">
+      <div class="form-group">
+        <label class="form-label" for="login-email">Username or Email</label>
+        <input type="text" id="login-email" class="form-control" required autocomplete="username" placeholder="admin">
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="login-password">Password</label>
+        <input type="password" id="login-password" class="form-control" required autocomplete="current-password" placeholder="••••">
+      </div>
+      <button type="submit" id="login-btn" class="btn btn-primary" style="width:100%;padding:0.75rem;">Sign In</button>
+    </form>
+
+    <div id="login-error" class="notice notice-error" style="margin-top:1rem;" hidden></div>
+    <p style="margin-top:1.25rem;font-size:0.82rem;text-align:center;">
+      <a href="../index.html" style="color:var(--brand);font-weight:600;">&larr; Return to public website</a>
+    </p>
+  </div>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/admin-auth.js"></script>
+</body>
+</html>

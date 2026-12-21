@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Business Settings | EZ CAR RENTALS Admin</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="admin-sidebar" id="admin-sidebar"></aside>
+    <main class="admin-main">
+      <div class="admin-topbar"><h1>Business Settings</h1></div>
+      <div id="settings-notice" hidden></div>
+
+      <div class="panel">
+        <form id="settings-form">
+          <div class="form-grid-2">
+            <div class="form-group"><label class="form-label" for="s-name">Business Name</label><input id="s-name" class="form-control"></div>
+            <div class="form-group"><label class="form-label" for="s-tagline">Tagline</label><input id="s-tagline" class="form-control"></div>
+            <div class="form-group"><label class="form-label" for="s-phone">Main Telephone</label><input id="s-phone" class="form-control" placeholder="+94 77 ..."></div>
+            <div class="form-group"><label class="form-label" for="s-phone2">Secondary Telephone</label><input id="s-phone2" class="form-control"></div>
+            <div class="form-group"><label class="form-label" for="s-whatsapp">WhatsApp Number (with country code)</label><input id="s-whatsapp" class="form-control" placeholder="+9477..."></div>
+            <div class="form-group"><label class="form-label" for="s-email">Email Address</label><input id="s-email" type="email" class="form-control"></div>
+          </div>
+          <div class="form-group"><label class="form-label" for="s-address">Main Business Address</label><input id="s-address" class="form-control"></div>
+          <div class="form-group"><label class="form-label" for="s-logo">Logo URL (local path or R2 URL)</label><input id="s-logo" class="form-control" placeholder="/assets/images/branding/logo.png"></div>
+          <h3 style="margin:1.25rem 0 0.75rem;">Social Media Links</h3>
+          <div class="form-grid-2">
+            <div class="form-group"><label class="form-label" for="s-fb">Facebook URL</label><input id="s-fb" type="url" class="form-control"></div>
+            <div class="form-group"><label class="form-label" for="s-ig">Instagram URL</label><input id="s-ig" type="url" class="form-control"></div>
+            <div class="form-group"><label class="form-label" for="s-yt">YouTube URL</label><input id="s-yt" type="url" class="form-control"></div>
+            <div class="form-group"><label class="form-label" for="s-tt">TikTok URL</label><input id="s-tt" type="url" class="form-control"></div>
+          </div>
+          <button type="submit" class="btn btn-primary">Save Settings</button>
+        </form>
+      </div>
+    </main>
+  </div>
+  <script src="../js/config.js"></script>
+  <script src="../js/demo-data.js"></script>
+  <script src="../js/utils.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/admin-common.js"></script>
+  <script src="../js/admin-settings.js"></script>
+</body>
+</html>

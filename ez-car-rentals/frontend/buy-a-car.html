@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cars for Sale in Sri Lanka | Buy a Car | EZ CAR RENTALS</title>
+  <meta name="description" content="Explore vehicles available for sale in Sri Lanka. Filter by brand, year, transmission, fuel type, and selling price.">
+  <link rel="canonical" href="https://ezcarrentals.lk/buy-a-car">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Buy a Car</h1>
+      <p>Browse quality vehicles available for direct purchase. Sold vehicles are automatically removed from this catalogue.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <form class="filters-card" id="sales-filter-form">
+        <div class="filters-grid">
+          <div>
+            <label class="form-label" for="s-filter-q">Search Car or Model</label>
+            <input type="search" id="s-filter-q" class="form-control" placeholder="e.g. Honda Fit, Premio">
+          </div>
+          <div>
+            <label class="form-label" for="s-filter-brand">Brand</label>
+            <select id="s-filter-brand" class="form-control"><option value="">All Brands</option></select>
+          </div>
+          <div>
+            <label class="form-label" for="s-filter-category">Category</label>
+            <select id="s-filter-category" class="form-control">
+              <option value="">All Categories</option>
+              <option value="Sedan">Sedan</option>
+              <option value="Hatchback">Hatchback</option>
+              <option value="SUV">SUV</option>
+              <option value="Van">Van</option>
+            </select>
+          </div>
+          <div>
+            <label class="form-label" for="s-filter-transmission">Transmission</label>
+            <select id="s-filter-transmission" class="form-control">
+              <option value="">Any</option>
+              <option value="Automatic">Automatic</option>
+              <option value="Manual">Manual</option>
+            </select>
+          </div>
+          <div>
+            <label class="form-label" for="s-filter-fuel">Fuel Type</label>
+            <select id="s-filter-fuel" class="form-control">
+              <option value="">Any</option>
+              <option value="Petrol">Petrol</option>
+              <option value="Diesel">Diesel</option>
+              <option value="Hybrid">Hybrid</option>
+              <option value="Electric">Electric</option>
+            </select>
+          </div>
+          <div>
+            <label class="form-label" for="s-filter-min-year">Min. Year</label>
+            <input type="number" id="s-filter-min-year" class="form-control" placeholder="e.g. 2016" min="1980" max="2027">
+          </div>
+          <div>
+            <label class="form-label" for="s-filter-max-price">Max Price (LKR)</label>
+            <input type="number" id="s-filter-max-price" class="form-control" placeholder="e.g. 15000000" min="0" step="100000">
+          </div>
+          <div style="display:flex;align-items:flex-end;gap:0.5rem;">
+            <button type="submit" class="btn btn-primary btn-sm">Filter</button>
+            <button type="button" id="sales-filter-reset" class="btn btn-outline btn-sm">Reset</button>
+          </div>
+        </div>
+      </form>
+
+      <div class="results-toolbar">
+        <span id="sales-count" style="font-weight:600;color:var(--text-muted);">Loading vehicles for sale...</span>
+      </div>
+
+      <div class="vehicle-grid" id="sales-grid"></div>
+
+      <div class="pagination-bar">
+        <button type="button" id="sales-load-more" class="btn btn-outline" hidden>Load More Vehicles</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/demo-data.js"></script>
+  <script src="./js/utils.js"></script>
+  <script src="./js/api.js"></script>
+  <script src="./js/layout.js"></script>
+  <script src="./js/buy-a-car.js"></script>
+</body>
+</html>

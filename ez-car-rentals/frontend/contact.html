@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | EZ CAR RENTALS</title>
+  <meta name="description" content="Contact EZ CAR RENTALS by telephone, WhatsApp, email, or send an inquiry directly for car rentals or car sales.">
+  <link rel="canonical" href="https://ezcarrentals.lk/contact">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p>Call, WhatsApp, email, or submit an inquiry form to confirm rental availability or arrange a car viewing.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="vehicle-detail-grid">
+        <div class="info-card" style="padding:2rem;">
+          <h2 style="font-size:1.35rem;margin-bottom:1rem;">Send Us an Inquiry</h2>
+          <form id="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="c-name">Customer Name *</label>
+                <input type="text" id="c-name" class="form-control" required placeholder="Your full name">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="c-phone">Telephone Number *</label>
+                <input type="tel" id="c-phone" class="form-control" required placeholder="+94 77 123 4567">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="c-email">Email Address</label>
+                <input type="email" id="c-email" class="form-control" placeholder="you@example.com">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="c-type">Inquiry Type *</label>
+                <select id="c-type" class="form-control" required>
+                  <option value="rental">Rental</option>
+                  <option value="buying">Buying</option>
+                  <option value="general">General</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="c-vehicle">Selected Vehicle (optional)</label>
+              <input type="text" id="c-vehicle" class="form-control" placeholder="e.g. Toyota Axio 2020">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="c-message">Message *</label>
+              <textarea id="c-message" class="form-control" required placeholder="Tell us your preferred dates or questions..."></textarea>
+            </div>
+            <button type="submit" id="contact-submit-btn" class="btn btn-primary btn-lg">Send Inquiry</button>
+          </form>
+          <div id="contact-error" class="form-error" hidden></div>
+          <div id="contact-success" class="form-success" hidden></div>
+        </div>
+
+        <div>
+          <div class="info-card" id="contact-details-card" style="padding:1.75rem;margin-bottom:1.25rem;">
+            <p>Loading contact details...</p>
+          </div>
+          <div class="info-card" style="padding:1.75rem;">
+            <h3>Branch Locations</h3>
+            <div id="contact-branches"><p>Loading branches...</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/demo-data.js"></script>
+  <script src="./js/utils.js"></script>
+  <script src="./js/api.js"></script>
+  <script src="./js/layout.js"></script>
+  <script src="./js/contact.js"></script>
+</body>
+</html>

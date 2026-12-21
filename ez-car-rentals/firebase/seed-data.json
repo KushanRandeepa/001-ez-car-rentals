@@ -1,0 +1,104 @@
+{
+  "websiteSettings": {
+    "general": {
+      "businessName": "EZ CAR RENTALS",
+      "tagline": "Reliable Car Rentals and Quality Cars for Sale in Sri Lanka",
+      "phone": "077 4134143",
+      "secondaryPhone": "077 9758887 / 034 2223283",
+      "whatsapp": "+94774134143",
+      "email": "info@ezcarrentals.lk",
+      "address": "Update main business address in Admin \u2192 Settings",
+      "logoUrl": "./assets/images/branding/logo.jpg",
+      "bannerUrl": "./assets/images/branding/banner.jpg",
+      "heroHeading": "Find Your Perfect Car with EZ CAR RENTALS",
+      "heroSubheading": "Reliable Car Rentals and Quality Cars for Sale. Discover Your Vehicle and Calculate Your Rental Cost Today.",
+      "aboutIntro": "Update your company introduction through Admin \u2192 Content & Settings.",
+      "aboutMission": "Update your business mission through Admin \u2192 Content & Settings.",
+      "aboutVision": "Update your business vision through Admin \u2192 Content & Settings.",
+      "rentalServiceDescription": "Browse our available rental vehicles, calculate your estimated rental cost instantly, and contact our team directly via phone, WhatsApp, or email to confirm your arrangement.",
+      "salesServiceDescription": "Explore our curated catalogue of vehicles available for sale, inspect detailed specifications and pricing, and contact our team directly to arrange a viewing and purchase.",
+      "defaultRentalTerms": "Estimated prices shown on the website exclude optional extras, fuel, and refundable security deposit unless stated. Final rental conditions and charges are confirmed directly with EZ CAR RENTALS.",
+      "social": {
+        "facebook": "https://www.facebook.com/",
+        "instagram": "",
+        "youtube": "",
+        "tiktok": ""
+      }
+    }
+  },
+  "services": {
+    "car-rental": {
+      "title": "Car Rental Services",
+      "description": "Flexible daily car rentals across Sri Lanka. Calculate your estimated rental cost upfront and contact us directly to confirm availability and terms.",
+      "steps": [
+        "Explore available rental vehicles.",
+        "Calculate estimated rental costs instantly.",
+        "Contact the business via Call, WhatsApp, or Email.",
+        "Confirm rental arrangements directly."
+      ],
+      "icon": "car"
+    },
+    "car-sales": {
+      "title": "Car Buying & Selling Services",
+      "description": "Discover quality vehicles available for sale with transparent pricing and full specifications. Reach out directly to inspect and purchase.",
+      "steps": [
+        "Explore vehicles available for sale.",
+        "View vehicle details, mileage, and prices.",
+        "Contact the business directly.",
+        "Arrange an inspection and purchase."
+      ],
+      "icon": "tag"
+    }
+  },
+  "vehicles": [
+    {
+      "slug": "toyota-axio-2020",
+      "brand": "Toyota",
+      "model": "Axio",
+      "year": 2020,
+      "category": "Sedan",
+      "classification": "rental",
+      "specs": {
+        "transmission": "Automatic",
+        "fuelType": "Hybrid",
+        "engineCapacity": "1500cc",
+        "passengerCapacity": 5,
+        "mileage": 48000,
+        "airConditioning": true,
+        "color": "Silver",
+        "condition": "Excellent",
+        "extras": [
+          "Bluetooth Audio",
+          "Reverse Camera",
+          "Dual Airbags",
+          "ABS"
+        ]
+      },
+      "description": "Comfortable and fuel-efficient Toyota Axio Hybrid sedan suitable for city travel and long-distance trips across Sri Lanka.",
+      "rental": {
+        "dailyRate": 8000,
+        "deposit": 25000,
+        "mileageLimitPerDay": 100,
+        "additionalCharges": [],
+        "terms": "Valid Sri Lankan driving license or IDP required. Fuel to be returned at the same level."
+      },
+      "sale": null,
+      "availability": {
+        "rental": "available",
+        "sale": "unavailable"
+      },
+      "images": [
+        {
+          "key": "",
+          "url": "/assets/images/placeholders/car-sedan.svg",
+          "alt": "Toyota Axio 2020",
+          "isPrimary": true,
+          "order": 0
+        }
+      ],
+      "featuredRental": true,
+      "featuredSale": false,
+      "published": true
+    }
+  ]
+}

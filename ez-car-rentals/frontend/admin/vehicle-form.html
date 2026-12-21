@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Add / Edit Vehicle | EZ CAR RENTALS Admin</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="admin-sidebar" id="admin-sidebar"></aside>
+    <main class="admin-main">
+      <div class="admin-topbar">
+        <h1 id="form-page-title">Add New Vehicle</h1>
+        <a href="./vehicles.html" class="btn btn-outline">&larr; Back to Vehicles</a>
+      </div>
+      <div id="vform-notice" hidden></div>
+
+      <form id="vehicle-form">
+        <div class="panel">
+          <div class="panel-header"><h2>Basic Details &amp; Classification</h2></div>
+          <div class="form-grid-3">
+            <div class="form-group">
+              <label class="form-label" for="v-brand">Brand *</label>
+              <input type="text" id="v-brand" class="form-control" required placeholder="e.g. Toyota">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="v-model">Model *</label>
+              <input type="text" id="v-model" class="form-control" required placeholder="e.g. Axio">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="v-year">Manufacturing Year *</label>
+              <input type="number" id="v-year" class="form-control" required min="1960" max="2027" value="2020">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="v-category">Category *</label>
+              <select id="v-category" class="form-control">
+                <option value="Sedan">Sedan</option>
+                <option value="Hatchback">Hatchback</option>
+                <option value="SUV">SUV</option>
+                <option value="Van">Van</option>
+                <option value="Luxury">Luxury</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="v-classification">Service Classification *</label>
+              <select id="v-classification" class="form-control">
+                <option value="rental">Rental Only</option>
+                <option value="sale">Sale Only</option>
+                <option value="both">Both Rental &amp; Sale (Single Record)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="v-reg">Registration No. (optional)</label>
+              <input type="text" id="v-reg" class="form-control" placeholder="e.g. CAA-1234">
+              <label style="font-size:0.8rem;display:flex;gap:0.4rem;align-items:center;margin-top:0.35rem;">
+                <input type="checkbox" id="v-show-reg"> Show publicly on details page
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header"><h2>Specifications</h2></div>
+          <div class="form-grid-3">
+            <div class="form-group">
+              <label class="form-label" for="v-transmission">Transmission</label>
+              <select id="v-transmission" class="form-control"><option value="Automatic">Automatic</option><option value="Manual">Manual</option></select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="v-fuel">Fuel Type</label>
+              <select id="v-fuel" class="form-control">
+                <option value="Petrol">Petrol</option><option value="Hybrid">Hybrid</option><option value="Diesel">Diesel</option><option value="Electric">Electric</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="v-engine">Engine Capacity</label>
+              <input type="text" id="v-engine" class="form-control" placeholder="e.g. 1500cc">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="v-passengers">Passenger Capacity</label>
+              <input type="number" id="v-passengers" class="form-control" value="5" min="1" max="60">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="v-mileage">Mileage (km)</label>
+              <input type="number" id="v-mileage" class="form-control" min="0" placeholder="e.g. 48000">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="v-color">Color</label>
+              <input type="text" id="v-color" class="form-control" placeholder="e.g. Silver">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="v-condition">Condition</label>
+              <input type="text" id="v-condition" class="form-control" value="Used">
+            </div>
+            <div class="form-group" style="display:flex;align-items:center;padding-top:1.35rem;">
+              <label style="display:flex;gap:0.45rem;align-items:center;font-weight:600;">
+                <input type="checkbox" id="v-ac" checked> Air Conditioning
+              </label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="v-description">Description</label>
+            <textarea id="v-description" class="form-control" placeholder="Describe vehicle condition, comfort, and highlights..."></textarea>
+          </div>
+        </div>
+
+        <div class="panel" id="rental-fields-panel">
+          <div class="panel-header"><h2>Rental Pricing &amp; Availability</h2></div>
+          <div class="form-grid-3">
+            <div class="form-group">
+              <label class="form-label" for="v-daily-rate">Daily Rental Rate (LKR) *</label>
+              <input type="number" id="v-daily-rate" class="form-control" min="0" placeholder="e.g. 8000">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="v-deposit">Security Deposit (LKR)</label>
+              <input type="number" id="v-deposit" class="form-control" min="0" placeholder="e.g. 25000">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="v-mileage-limit">Daily Mileage Limit (km)</label>
+              <input type="number" id="v-mileage-limit" class="form-control" min="0" placeholder="e.g. 100">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="v-rental-status">Rental Availability</label>
+              <select id="v-rental-status" class="form-control">
+                <option value="available">Available</option>
+                <option value="rented">Currently Rented</option>
+                <option value="reserved">Reserved</option>
+                <option value="unavailable">Unavailable</option>
+              </select>
+            </div>
+            <div class="form-group" style="display:flex;align-items:center;padding-top:1.35rem;">
+              <label style="display:flex;gap:0.45rem;align-items:center;font-weight:600;">
+                <input type="checkbox" id="v-featured-rental"> Feature on Homepage (Rental)
+              </label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="v-rental-terms">Vehicle-Specific Rental Terms (optional)</label>
+            <textarea id="v-rental-terms" class="form-control" placeholder="Leave blank to use default business rental terms."></textarea>
+          </div>
+        </div>
+
+        <div class="panel" id="sale-fields-panel" hidden>
+          <div class="panel-header"><h2>Sales Pricing &amp; Availability</h2></div>
+          <div class="form-grid-3">
+            <div class="form-group">
+              <label class="form-label" for="v-sale-price">Selling Price (LKR) *</label>
+              <input type="number" id="v-sale-price" class="form-control" min="0" placeholder="e.g. 8500000">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="v-sale-status">Sale Availability</label>
+              <select id="v-sale-status" class="form-control">
+                <option value="available">Available for Sale</option>
+                <option value="sold">Sold</option>
+                <option value="unavailable">Unavailable</option>
+              </select>
+            </div>
+            <div class="form-group" style="display:flex;flex-direction:column;gap:0.5rem;padding-top:1.1rem;">
+              <label style="display:flex;gap:0.45rem;align-items:center;font-weight:600;"><input type="checkbox" id="v-sale-negotiable"> Negotiable</label>
+              <label style="display:flex;gap:0.45rem;align-items:center;font-weight:600;"><input type="checkbox" id="v-featured-sale"> Feature on Homepage (Sale)</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header"><h2>Vehicle Photographs (Cloudflare R2)</h2></div>
+          <div class="form-group">
+            <label class="form-label" for="v-image-upload">Upload Images (JPEG, PNG, WebP, AVIF &mdash; max 5 MB each)</label>
+            <input type="file" id="v-image-upload" class="form-control" accept="image/jpeg,image/png,image/webp,image/avif" multiple>
+          </div>
+          <div class="image-upload-grid" id="uploaded-images-grid"></div>
+        </div>
+
+        <div style="display:flex;gap:0.75rem;">
+          <button type="submit" class="btn btn-primary" style="padding:0.75rem 1.75rem;">Save Vehicle</button>
+          <a href="./vehicles.html" class="btn btn-outline" style="padding:0.75rem 1.25rem;">Cancel</a>
+        </div>
+      </form>
+    </main>
+  </div>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/demo-data.js"></script>
+  <script src="../js/utils.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/admin-common.js"></script>
+  <script src="../js/admin-vehicle-form.js"></script>
+</body>
+</html>

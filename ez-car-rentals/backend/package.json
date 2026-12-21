@@ -1,0 +1,16 @@
+{
+  "name": "ez-car-rentals-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloudflare Workers REST API for EZ CAR RENTALS (Firestore + Firebase Auth + Cloudflare R2)",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail",
+    "check": "node --check src/index.js"
+  },
+  "devDependencies": {
+    "wrangler": "^3.90.0"
+  }
+}

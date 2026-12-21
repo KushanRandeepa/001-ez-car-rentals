@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <rect width="640" height="400" fill="#F2F3F5"/>
+  <ellipse cx="320" cy="296" rx="196" ry="20" fill="#D9DCE2"/>
+  <path d="M136 254 L162 174 Q182 146 256 146 L390 146 Q438 148 470 192 L508 214 Q526 226 526 252 L526 278 L120 278 L120 258 Z" fill="#E51B23"/>
+  <path d="M174 180 Q190 158 252 158 L314 158 L314 202 L162 202 Z" fill="#F4F6F9"/>
+  <path d="M330 158 L384 158 Q420 160 452 202 L330 202 Z" fill="#F4F6F9"/>
+  <circle cx="208" cy="278" r="34" fill="#111111"/>
+  <circle cx="208" cy="278" r="18" fill="#B5BBC4"/>
+  <circle cx="442" cy="278" r="34" fill="#111111"/>
+  <circle cx="442" cy="278" r="18" fill="#B5BBC4"/>
+  <text x="320" y="362" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#666666">Hatchback — Replace with vehicle photo via Admin (R2)</text>
+</svg>

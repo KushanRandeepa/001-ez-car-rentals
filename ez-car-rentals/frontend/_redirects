@@ -1,0 +1,16 @@
+# Clean URL redirects for Cloudflare Pages
+# Proxy dynamic SEO vehicle pages & sitemap through your Cloudflare Worker URL
+# Replace https://ez-car-rentals-api.YOUR_SUBDOMAIN.workers.dev with your deployed Worker URL.
+
+/sitemap.xml  https://ez-car-rentals-api.YOUR_SUBDOMAIN.workers.dev/sitemap.xml  200
+/rent-a-car   /rent-a-car.html   200
+/buy-a-car    /buy-a-car.html    200
+/about        /about.html        200
+/services     /services.html     200
+/branches     /branches.html     200
+/contact      /contact.html      200
+/admin        /admin/index.html  200
+
+# Individual SEO-indexable vehicle pages served by Worker
+/rent-a-car/*     https://ez-car-rentals-api.YOUR_SUBDOMAIN.workers.dev/rent-a-car/:splat     200
+/cars-for-sale/*  https://ez-car-rentals-api.YOUR_SUBDOMAIN.workers.dev/cars-for-sale/:splat  200

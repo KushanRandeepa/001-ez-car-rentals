@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EZ CAR RENTALS | Car Rental &amp; Cars for Sale in Sri Lanka</title>
+  <meta name="description" content="Find your perfect car with EZ CAR RENTALS. Reliable car rentals with an instant rental price calculator and quality vehicles for sale in Sri Lanka.">
+  <link rel="canonical" href="https://ezcarrentals.lk/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="EZ CAR RENTALS | Car Rental &amp; Cars for Sale in Sri Lanka">
+  <meta property="og:description" content="Calculate your estimated car rental price instantly and explore vehicles for sale in Sri Lanka.">
+  <meta property="og:image" content="./assets/images/branding/hero-banner.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRental",
+    "name": "EZ CAR RENTALS",
+    "url": "https://ezcarrentals.lk/",
+    "description": "Car rental and car buying and selling services in Sri Lanka."
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <!-- HERO SECTION WITH PROMINENT RENTAL CALCULATOR -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">Sri Lanka &bull; Rental &amp; Sales</span>
+          <h1 id="hero-heading">Find Your Perfect Car with EZ CAR RENTALS</h1>
+          <p id="hero-subheading">Reliable Car Rentals and Quality Cars for Sale. Discover Your Vehicle and Calculate Your Rental Cost Today.</p>
+          <div style="display:flex;gap:0.75rem;flex-wrap:wrap;">
+            <a href="./rent-a-car.html" class="btn btn-primary btn-lg">Browse Rental Cars</a>
+            <a href="./buy-a-car.html" class="btn btn-dark btn-lg">Explore Cars for Sale</a>
+          </div>
+          <div class="hero-trust-row">
+            <span class="hero-trust-item"><span class="hero-trust-dot"></span> Transparent Daily Rates</span>
+            <span class="hero-trust-item"><span class="hero-trust-dot"></span> Instant Price Estimate</span>
+            <span class="hero-trust-item"><span class="hero-trust-dot"></span> Direct Call &amp; WhatsApp</span>
+          </div>
+          <div class="hero-sales-inline">
+            <div>
+              <strong>Looking to Buy a Car?</strong>
+              <span>Browse verified vehicles currently available for purchase.</span>
+            </div>
+            <a href="./buy-a-car.html" class="btn btn-outline btn-sm">Explore Cars for Sale &rarr;</a>
+          </div>
+        </div>
+
+        <!-- PRIMARY INTERACTIVE RENTAL CALCULATOR -->
+        <div class="calc-card" id="rental-calculator">
+          <div class="calc-card-header">
+            <h2>Rental Price Calculator</h2>
+            <span class="calc-pill">Instant Estimate</span>
+          </div>
+          <form id="hero-calc-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="hero-vehicle">Select a Vehicle</label>
+              <select id="hero-vehicle" class="form-control" required>
+                <option value="">Loading available vehicles...</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="hero-pickup">Pickup Date</label>
+                <input type="date" id="hero-pickup" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="hero-return">Return Date</label>
+                <input type="date" id="hero-return" class="form-control" required>
+              </div>
+            </div>
+            <button type="submit" id="hero-calc-btn" class="btn btn-primary btn-lg btn-block">Calculate Rental Price</button>
+          </form>
+
+          <div id="hero-calc-error" class="form-error" hidden></div>
+
+          <div id="hero-calc-result" class="calc-result" hidden aria-live="polite">
+            <div class="calc-result-grid">
+              <div>
+                <div class="calc-metric-label">Selected Vehicle</div>
+                <div class="calc-metric-value" id="calc-res-vehicle">—</div>
+              </div>
+              <div>
+                <div class="calc-metric-label">Rental Duration</div>
+                <div class="calc-metric-value" id="calc-res-duration">—</div>
+              </div>
+              <div>
+                <div class="calc-metric-label">Daily Rate</div>
+                <div class="calc-metric-value" id="calc-res-rate">—</div>
+              </div>
+              <div>
+                <div class="calc-metric-label">Dates</div>
+                <div class="calc-metric-value" id="calc-res-dates" style="font-size:0.88rem;">—</div>
+              </div>
+            </div>
+            <div class="calc-total-box">
+              <span style="font-weight:700;">Estimated Rental Cost</span>
+              <span class="calc-total-price" id="calc-res-total">—</span>
+            </div>
+            <div class="calc-actions">
+              <a id="calc-action-call" href="#" class="btn btn-primary btn-sm">Call to Rent</a>
+              <a id="calc-action-wa" href="#" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">WhatsApp Inquiry</a>
+              <a id="calc-action-view" href="#" class="btn btn-outline btn-sm">View Details</a>
+            </div>
+            <p class="calc-disclaimer">This calculation is an estimate only. No online booking or payment &mdash; final rental conditions and charges must be confirmed directly with EZ CAR RENTALS.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECONDARY CAR SALES PROMOTION STRIP -->
+    <section class="promo-strip">
+      <div class="container promo-strip-inner">
+        <div>
+          <h3>Looking to Buy a Car?</h3>
+          <p>Check out our latest vehicles for sale with transparent LKR pricing and full specifications.</p>
+        </div>
+        <a href="./buy-a-car.html" class="btn btn-dark">Explore Cars for Sale &rarr;</a>
+      </div>
+    </section>
+
+    <!-- FEATURED RENTAL VEHICLES -->
+    <section class="reveal section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Rent a Car</span>
+            <h2>Featured Rental Vehicles</h2>
+            <p class="section-subtitle">Browse well-maintained vehicles ready for daily rental across Sri Lanka.</p>
+          </div>
+          <a href="./rent-a-car.html" class="btn btn-outline">View All Rentals &rarr;</a>
+        </div>
+        <div class="vehicle-grid" id="featured-rentals-grid">
+          <div class="empty-state" style="grid-column:1/-1;"><p>Loading rental vehicles...</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED CARS FOR SALE -->
+    <section class="reveal section section-light">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Buy a Car</span>
+            <h2>Featured Vehicles for Sale</h2>
+            <p class="section-subtitle">Explore available cars for outright purchase and contact us for inspections.</p>
+          </div>
+          <a href="./buy-a-car.html" class="btn btn-outline">View All Sales &rarr;</a>
+        </div>
+        <div class="vehicle-grid" id="featured-sales-grid">
+          <div class="empty-state" style="grid-column:1/-1;"><p>Loading vehicles for sale...</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE EZ CAR RENTALS -->
+    <section class="reveal section">
+      <div class="container">
+        <div class="section-center">
+          <span class="eyebrow">Why Choose Us</span>
+          <h2>Why Choose EZ CAR RENTALS?</h2>
+          <p class="section-subtitle">Simple, honest car rental pricing and direct vehicle sales without hidden checkout steps.</p>
+        </div>
+        <div class="features-grid">
+          <div class="info-card">
+            <div class="info-card-icon">01</div>
+            <h3>Instant Rental Estimates</h3>
+            <p>Select your car and dates directly on the homepage to get an immediate estimated cost in LKR.</p>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon">02</div>
+            <h3>Direct Human Support</h3>
+            <p>Speak directly with our team via telephone, WhatsApp, or email to confirm terms before you commit.</p>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon">03</div>
+            <h3>Rental &amp; Sales Under One Roof</h3>
+            <p>Rent a vehicle for your trip or browse cars for sale with full specifications and clear pricing.</p>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon">04</div>
+            <h3>Live Availability Updates</h3>
+            <p>Our fleet availability and daily rates are updated directly by our team to keep listings current.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR SERVICES -->
+    <section class="reveal section section-light">
+      <div class="container">
+        <div class="section-center">
+          <span class="eyebrow">What We Offer</span>
+          <h2>Our Services</h2>
+        </div>
+        <div class="two-col-grid">
+          <div class="info-card" style="padding:2rem;">
+            <h3>Car Rental Services</h3>
+            <p>Discover available rental vehicles, compare daily rates, calculate your estimated rental cost, and contact us directly to confirm your rental dates.</p>
+            <a href="./rent-a-car.html" class="btn btn-primary btn-sm" style="margin-top:0.5rem;">Rent a Car &rarr;</a>
+          </div>
+          <div class="info-card" style="padding:2rem;">
+            <h3>Car Buying &amp; Selling</h3>
+            <p>Browse vehicles available for sale, review mileage and specifications, and reach out directly to arrange a viewing and complete your purchase.</p>
+            <a href="./buy-a-car.html" class="btn btn-dark btn-sm" style="margin-top:0.5rem;">Buy a Car &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="reveal section">
+      <div class="container">
+        <div class="section-center">
+          <span class="eyebrow">Simple Process</span>
+          <h2>How It Works</h2>
+        </div>
+        <div class="steps-grid">
+          <div class="info-card">
+            <div class="step-number">1</div>
+            <h3>Choose a Vehicle</h3>
+            <p>Browse our rental fleet or cars for sale using search and smart filters.</p>
+          </div>
+          <div class="info-card">
+            <div class="step-number">2</div>
+            <h3>Calculate Your Cost</h3>
+            <p>Pick your pickup and return dates to see your estimated rental total immediately.</p>
+          </div>
+          <div class="info-card">
+            <div class="step-number">3</div>
+            <h3>Contact Us Directly</h3>
+            <p>Use Call, WhatsApp, or Email with your pre-filled vehicle and rental details.</p>
+          </div>
+          <div class="info-card">
+            <div class="step-number">4</div>
+            <h3>Confirm &amp; Drive</h3>
+            <p>Finalize terms, documentation, and pickup directly with our team.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CUSTOMER TESTIMONIALS (Shown automatically when added in Admin) -->
+    <section class="reveal section section-light" id="testimonials-section" hidden>
+      <div class="container">
+        <div class="section-center">
+          <span class="eyebrow">Customer Feedback</span>
+          <h2>Customer Testimonials</h2>
+        </div>
+        <div class="three-col-grid" id="testimonials-grid"></div>
+      </div>
+    </section>
+
+    <!-- BRANCH LOCATIONS -->
+    <section class="reveal section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Find Us</span>
+            <h2>Branch Locations</h2>
+          </div>
+          <a href="./branches.html" class="btn btn-outline">View All Branches &rarr;</a>
+        </div>
+        <div class="three-col-grid" id="home-branches-grid">
+          <div class="empty-state" style="grid-column:1/-1;"><p>Loading branches...</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT CALL TO ACTION -->
+    <section class="section section-dark">
+      <div class="container" style="text-align:center;">
+        <span class="eyebrow" style="color:#FFE5E6;">Get in Touch</span>
+        <h2 style="font-size:clamp(1.7rem,3vw,2.4rem);color:#FFFFFF;">Ready to Rent or Buy a Vehicle?</h2>
+        <p style="max-width:56ch;margin:0.6rem auto 1.75rem;">Contact EZ CAR RENTALS directly via telephone, WhatsApp, or our inquiry form. Our team will confirm availability and final arrangements.</p>
+        <div id="home-contact-actions" style="display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/demo-data.js"></script>
+  <script src="./js/utils.js"></script>
+  <script src="./js/calculator.js"></script>
+  <script src="./js/api.js"></script>
+  <script src="./js/layout.js"></script>
+  <script src="./js/home.js"></script>
+</body>
+</html>

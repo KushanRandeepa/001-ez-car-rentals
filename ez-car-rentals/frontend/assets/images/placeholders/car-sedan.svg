@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <rect width="640" height="400" fill="#F2F3F5"/>
+  <ellipse cx="320" cy="295" rx="220" ry="22" fill="#D9DCE2"/>
+  <path d="M108 250 L165 182 Q200 150 285 150 L395 150 Q445 152 485 190 L538 214 Q560 225 560 250 L560 278 L88 278 L88 256 Z" fill="#222222"/>
+  <path d="M180 185 Q208 162 280 162 L332 162 L332 204 L160 204 Z" fill="#E9EDF2"/>
+  <path d="M348 162 L392 162 Q434 164 468 204 L348 204 Z" fill="#E9EDF2"/>
+  <rect x="88" y="246" width="18" height="12" rx="4" fill="#E51B23"/>
+  <rect x="536" y="244" width="24" height="10" rx="3" fill="#FFF3C4"/>
+  <circle cx="195" cy="278" r="36" fill="#111111"/>
+  <circle cx="195" cy="278" r="20" fill="#B5BBC4"/>
+  <circle cx="458" cy="278" r="36" fill="#111111"/>
+  <circle cx="458" cy="278" r="20" fill="#B5BBC4"/>
+  <text x="320" y="362" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#666666">Sedan — Replace with vehicle photo via Admin (R2)</text>
+</svg>

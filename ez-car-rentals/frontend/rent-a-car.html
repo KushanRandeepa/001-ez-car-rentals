@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rent a Car in Sri Lanka | EZ CAR RENTALS</title>
+  <meta name="description" content="Explore affordable rental vehicles in Sri Lanka. Filter by brand, category, transmission, fuel type, seats, and daily rental price.">
+  <link rel="canonical" href="https://ezcarrentals.lk/rent-a-car">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Rent a Car</h1>
+      <p>Browse our rental fleet, compare daily rates in LKR, and open any vehicle to calculate your exact estimated rental cost.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <form class="filters-card" id="rental-filter-form">
+        <div class="filters-grid">
+          <div style="grid-column: span 2;">
+            <label class="form-label" for="filter-vehicle">Select a Vehicle</label>
+            <select id="filter-vehicle" class="form-control">
+              <option value="">All Rental Vehicles</option>
+            </select>
+          </div>
+          <div>
+            <label class="form-label" for="filter-transmission">Transmission</label>
+            <select id="filter-transmission" class="form-control">
+              <option value="">Any</option>
+              <option value="Automatic">Automatic</option>
+              <option value="Manual">Manual</option>
+            </select>
+          </div>
+          <div>
+            <label class="form-label" for="filter-fuel">Fuel Type</label>
+            <select id="filter-fuel" class="form-control">
+              <option value="">Any</option>
+              <option value="Petrol">Petrol</option>
+              <option value="Diesel">Diesel</option>
+              <option value="Hybrid">Hybrid</option>
+              <option value="Electric">Electric</option>
+            </select>
+          </div>
+          <div>
+            <label class="form-label" for="filter-passengers">Min. Passengers</label>
+            <select id="filter-passengers" class="form-control">
+              <option value="">Any</option>
+              <option value="4">4+ Seats</option>
+              <option value="5">5+ Seats</option>
+              <option value="7">7+ Seats</option>
+              <option value="10">10+ Seats</option>
+            </select>
+          </div>
+          <div>
+            <label class="form-label" for="filter-max-price">Max Daily Price (LKR)</label>
+            <input type="number" id="filter-max-price" class="form-control" placeholder="e.g. 12000" min="0" step="500">
+          </div>
+          <div>
+            <label class="form-label" for="filter-availability">Availability</label>
+            <select id="filter-availability" class="form-control">
+              <option value="">All Statuses</option>
+              <option value="available">Available Now</option>
+              <option value="rented">Currently Rented</option>
+              <option value="reserved">Reserved</option>
+            </select>
+          </div>
+        </div>
+        <div style="margin-top:0.9rem;display:flex;gap:0.65rem;flex-wrap:wrap;">
+          <button type="submit" class="btn btn-primary btn-sm">Apply Filters</button>
+          <button type="button" id="rental-filter-reset" class="btn btn-outline btn-sm">Reset</button>
+        </div>
+      </form>
+
+      <div class="results-toolbar">
+        <span id="rental-count" style="font-weight:600;color:var(--text-muted);">Loading rental vehicles...</span>
+      </div>
+
+      <div class="vehicle-grid" id="rental-grid"></div>
+
+      <div class="pagination-bar">
+        <button type="button" id="rental-load-more" class="btn btn-outline" hidden>Load More Vehicles</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/demo-data.js"></script>
+  <script src="./js/utils.js"></script>
+  <script src="./js/api.js"></script>
+  <script src="./js/layout.js"></script>
+  <script src="./js/rent-a-car.js"></script>
+</body>
+</html>
